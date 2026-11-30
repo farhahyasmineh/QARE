@@ -1,0 +1,6 @@
+{
+  "name": "QARE",
+  "description": "QARE — Brand Monitoring & Crisis Management Platform for tracking reputation, analyzing complaints, and managing resolution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
